@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألحان | سوق إلكتروني للتسوق في اليمن</title>
+<meta name="description" content="ألحان — منصة تجارة إلكترونية يمنية: منتجات ومتاجر وعروض وسلة وطلبات وحسابات، الدفع عند الاستلام.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2300c853'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>أ</text></svg>">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:#f7f9f7;color:#14201a}
+button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}img{display:block}
+:root{--g:#00c853;--gd:#00913f;--mut:#6b7a70;--line:#e2eae4;--red:#ff3040}
+header{position:sticky;top:0;z-index:20;background:#fffffff5;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hin{max-width:1280px;margin:auto;display:flex;align-items:center;gap:14px;padding:12px 20px 8px}
+.logo{font-size:31px;font-weight:900;color:var(--gd);line-height:1;flex:none}.logo span{color:#14201a}.logo small{display:block;font-size:11px;color:var(--mut);font-weight:600;margin-top:3px}
+.city{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 12px;flex:none}
+.search{flex:1;min-width:180px;display:flex;background:#fff;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}.search input{flex:1;border:0;outline:0;padding:12px 18px;min-width:0}.search button{background:var(--g);color:#fff;border:0;padding:0 26px;font-weight:800}
+.hbtn{position:relative;background:#fff;border:1px solid var(--line);border-radius:999px;width:45px;height:45px;font-size:19px;flex:none}.hbtn i{position:absolute;top:-6px;left:-6px;background:var(--red);color:#fff;font-style:normal;font-size:11px;border-radius:999px;padding:1px 7px}
+.account{background:var(--g);color:#fff;border:0;border-radius:999px;padding:12px 22px;font-weight:900;flex:none;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.navrow{max-width:1280px;margin:auto;display:flex;gap:4px;padding:0 20px 10px;overflow-x:auto;scrollbar-width:none}.navrow::-webkit-scrollbar{display:none}
+.navrow button{background:none;border:0;padding:9px 15px;border-radius:999px;font-weight:700;color:#33463a;white-space:nowrap}.navrow button:hover,.navrow button.on{background:#e6f7ec;color:var(--gd)}
+.benefits{border-top:1px solid var(--line);background:#fff;padding:8px 16px;color:#2c4a38;font-weight:700;font-size:13.5px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.benefits span{margin:0 12px}.benefits b{color:var(--g)}
+.wrap{max-width:1280px;margin:auto;padding:24px 20px 70px}h2.sec{font-size:28px;margin:36px 0 6px}.sub{color:var(--mut);margin:0 0 18px}
+.cats{display:flex;gap:14px;overflow-x:auto;padding:8px 2px 16px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.cat{min-width:122px;background:#fff;border:1.5px solid var(--line);border-radius:90px 90px 22px 22px;padding:10px 10px 14px;text-align:center;font-weight:800;color:#14201a}
+.cat img{width:100%;height:104px;object-fit:cover;border-radius:80px 80px 16px 16px;margin-bottom:10px}.cat.on,.cat:hover{background:var(--g);color:#fff;border-color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(252px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:.2s;position:relative;display:flex;flex-direction:column}.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px #1232}
+.pimg{height:215px;position:relative;cursor:pointer;background:#e9f2ec}.pimg img{width:100%;height:100%;object-fit:cover}.off{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;border-radius:999px;padding:3px 12px;font-weight:900;font-size:13px;z-index:2}
+.fav{position:absolute;top:10px;left:10px;background:#fff;border:0;border-radius:50%;width:38px;height:38px;font-size:18px;box-shadow:0 4px 14px #0002;z-index:2}.fav.on{color:var(--red)}
+.cbody{padding:16px;display:flex;flex-direction:column;flex:1}.store{color:var(--gd);font-size:13px;font-weight:800;cursor:pointer}.pname{font-weight:800;font-size:17px;margin:5px 0;cursor:pointer;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:52px}
+.rate{color:#f59e0b;font-size:14px}.ship{color:var(--mut);font-size:13px}.price{font-size:21px;font-weight:900;margin:8px 0}.price s{color:#a3b3a8;font-size:15px;font-weight:600}
+.add{width:100%;background:var(--g);color:#fff;border:0;border-radius:14px;padding:13px;font-weight:900;font-size:16px;margin-top:auto}.add:hover{background:var(--gd)}
+.stores{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}.storecard{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-align:center;cursor:pointer;padding-bottom:18px}.storecard:hover{border-color:var(--g)}
+.storecard .cover{height:110px;width:100%;object-fit:cover}.storecard .av{width:72px;height:72px;margin:-36px auto 0;border-radius:50%;object-fit:cover;border:4px solid #fff;position:relative}.storecard h3{margin:10px 0 3px}.storecard p{color:var(--mut);margin:2px 0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:18px 0}.chip{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:9px 18px;font-weight:700}.chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+.layout{display:grid;grid-template-columns:250px 1fr;gap:24px;align-items:start}.filters{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;position:sticky;top:170px}.filters h3{margin:16px 0 10px}.filters label{display:block;margin:8px 0;color:#33463a;cursor:pointer}
+.cta{background:linear-gradient(135deg,#062e1a,#00913f);color:#fff;border-radius:28px;padding:44px;margin-top:50px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}.cta h2{margin:0 0 8px;font-size:32px}.cta p{color:#d6f2df;margin:0;line-height:1.9}.cta button{background:#fff;color:var(--gd);border:0;border-radius:999px;padding:15px 32px;font-weight:900;font-size:17px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.cartitem{display:flex;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding:16px 0}.cartitem img{width:88px;height:88px;border-radius:18px;object-fit:cover;flex:none}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:900}
+.totals{font-size:17px;line-height:2}.totals .grand{font-size:23px;font-weight:900;color:var(--gd)}
+form .fld{margin:14px 0}form label{font-weight:800;display:block;margin-bottom:6px}form input,form select,form textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 16px;background:#fff;outline:0}form input:focus,form select:focus,form textarea:focus{border-color:var(--g)}
+.bigbtn{width:100%;background:var(--g);color:#fff;border:0;border-radius:16px;padding:16px;font-weight:900;font-size:18px;margin-top:16px}.bigbtn:disabled{opacity:.55}.ghost{background:#fff;color:var(--gd);border:1.5px solid var(--g);border-radius:16px;padding:14px 26px;font-weight:900}
+.order{border:1px solid var(--line);border-radius:20px;padding:20px;margin:16px 0;background:#fff}.steps{display:flex;margin:18px 0}.step{flex:1;text-align:center;color:var(--mut);font-size:13px;position:relative;padding-top:22px}.step:before{content:'';position:absolute;top:6px;right:50%;transform:translateX(50%);width:14px;height:14px;border-radius:50%;background:#d5e2d9}.step.done{color:var(--gd);font-weight:800}.step.done:before{background:var(--g)}
+.modal{position:fixed;inset:0;background:#0008;z-index:30;display:grid;place-items:center;padding:18px}.mbox{background:#fff;border-radius:26px;max-width:780px;width:100%;max-height:92vh;overflow:auto;padding:28px;position:relative}.x{position:absolute;top:14px;left:14px;background:#f1f5f2;border:0;border-radius:50%;width:40px;height:40px;font-size:18px;z-index:2}
+.authwrap{max-width:980px;margin:26px auto;display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.authside{background:linear-gradient(rgba(4,60,32,.72),rgba(4,60,32,.72)),url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80') center/cover;color:#fff;padding:44px}.authside h2{font-size:34px;margin:0 0 14px}.authside li{margin:12px 0;font-size:17px}
+.authform{padding:36px}.authtabs{display:flex;background:#eef4ef;border-radius:999px;padding:5px;margin-bottom:22px}.authtabs button{flex:1;border:0;background:none;padding:12px;border-radius:999px;font-weight:900;color:var(--mut)}.authtabs button.on{background:var(--g);color:#fff}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:12px}.roles label{border:1.5px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;text-align:center}.roles input{width:auto}.err{background:#ffe9ec;color:#b00020;border-radius:14px;padding:12px 16px;font-weight:700;margin:12px 0}.ok{background:#e6f7ec;color:var(--gd);border-radius:14px;padding:12px 16px;font-weight:700;margin:12px 0}
+.profilehead{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.bigav{width:84px;height:84px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-size:36px;font-weight:900}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:22px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}.stat b{font-size:30px;color:var(--gd);display:block}
+footer{background:#0b2417;color:#cfe8d8;margin-top:60px}.fin{max-width:1280px;margin:auto;padding:46px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:30px}footer h4{color:#fff}footer a{display:block;margin:9px 0;cursor:pointer}.copy{text-align:center;padding:18px;border-top:1px solid #ffffff22}
+.toast{position:fixed;bottom:26px;right:50%;transform:translateX(50%);background:#14201a;color:#fff;font-weight:800;border-radius:999px;padding:13px 28px;z-index:40;box-shadow:0 12px 40px #0006;max-width:92vw;text-align:center}
+.empty{text-align:center;padding:60px 20px;color:var(--mut);font-size:18px}.empty .e{font-size:70px}.bottomnav{display:none}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.filters{position:static}.authwrap{grid-template-columns:1fr}.authside{display:none}.city{display:none}}
+@media(max-width:640px){.hin{gap:8px;padding:10px 12px 6px}.logo{font-size:24px}.logo small{display:none}.account{padding:10px 14px}.search{order:5;flex-basis:100%}.wrap{padding:18px 14px 90px}body{padding-bottom:62px}.bottomnav{display:flex;position:fixed;bottom:0;right:0;left:0;z-index:25;background:#fffffff5;border-top:1px solid var(--line);justify-content:space-around;padding:9px}.bottomnav button{background:none;border:0;font-size:13px;font-weight:800;color:#33463a}.bottomnav span{display:block;font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="hin">
+<a class="logo" href="#" onclick="go('home');return false">ألحان<span>.</span><small>alhan.web.app · سوق اليمن الإلكتروني</small></a>
+<select class="city" id="city" aria-label="مدينة التوصيل" onchange="render()"><option>حضرموت</option><option>عدن</option><option>صنعاء</option><option>تعز</option><option>الحديدة</option><option>مأرب</option></select>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن أي منتج... عسل، سماعة، حقيبة" aria-label="بحث"><button onclick="doSearch()">بحث</button></div>
+<button class="hbtn" onclick="go('favs')" aria-label="المفضلة">♡<i id="favBadge" hidden>0</i></button>
+<button class="hbtn" onclick="go('cart')" aria-label="سلة التسوق">🛍️<i id="cartBadge" hidden>0</i></button>
+<button class="account" id="accountBtn" onclick="go(user?'account':'auth')">تسجيل الدخول</button>
+</div><nav class="navrow" id="nav"></nav>
+<div class="benefits"><span><b>✦</b> شحن سريع إلى باب منزلك</span><span><b>✦</b> الدفع عند الاستلام</span><span><b>✦</b> بائعون موثوقون ومُتحقّق منهم</span><span><b>✦</b> إرجاع خلال ٢٤ ساعة</span><span><b>✦</b> دعم خلال 24 ساعة</span><span><b>✦</b> عروض تتجدد كل يوم</span></div>
+</header>
+<main class="wrap" id="app"></main>
+<footer><div class="fin">
+<div><div class="logo" style="color:#fff">ألحان<span style="color:var(--g)">.</span></div><p>منصة تجارة إلكترونية متكاملة في اليمن لبدء وإدارة أعمالك بكل سهولة وأمان.</p></div>
+<div><h4>حسابي</h4><a onclick="go('auth')">إنشاء حساب / تسجيل الدخول</a><a onclick="go('orders')">تتبع الطلبات</a><a onclick="go('favs')">المفضلة</a><a onclick="go('cart')">سلة التسوق</a><a onclick="toast('الاسترجاع خلال ٢٤ ساعة من الاستلام ↩️')">الاسترجاع والاستبدال</a></div>
+<div><h4>معلومات</h4><a onclick="go('about')">من نحن</a><a onclick="toast('نحمي بياناتك ولا نشاركها مع طرف ثالث 🔒')">سياسة الخصوصية</a><a onclick="toast('الدفع عند الاستلام والتوصيل لكل المدن اليمنية 🚚')">سياسة الشحن</a><a onclick="go('seller')">اتفاقية البائع</a></div>
+<div><h4>تواصل معنا</h4><p>هل لديك استفسار؟ نحن هنا.</p><p>📍 الجمهورية اليمنية — حضرموت</p><p>🌐 alhan.web.app</p></div>
+</div><div class="copy">© 2026 ألحان — جميع الحقوق محفوظة · صُنع بـ 💚 في اليمن</div></footer>
+<nav class="bottomnav"><button onclick="go('home')"><span>⌂</span>الرئيسية</button><button onclick="go('products')"><span>🛍️</span>المنتجات</button><button onclick="go('stores')"><span>🏪</span>المتاجر</button><button onclick="go('cart')"><span>🧺</span>السلة</button><button onclick="go(user?'account':'auth')"><span>👤</span>حسابي</button></nav>
+<div id="modal"></div>
+<script>
+const U=id=>'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w=800&q=80';
+const CATS=[['الكل','1441986300917-64674bd600d8'],['حقائب','1584917865442-de89df76afd3'],['ملابس نسائية','1595777457583-95e059d581b8'],['عطور','1541643600914-78b084683601'],['ساعات','1524592094714-0f0654e20314'],['ملابس رجالية','1551028719-00167b16eac5'],['مجوهرات وإكسسوارات','1515562141207-7a88fb7ce338'],['ملابس أطفال','1519238263530-99bdd11df2ea'],['إلكترونيات','1505740420928-5e560c06d30e'],['بخور','1615634260167-c8cdede054de'],['أجهزة منزلية','1570222094114-d054a817e56b'],['أحذية','1542291026-7eec264c27ff'],['العناية الشخصية','1596462502278-27bfdc403348'],['أدوات منزلية','1584622650111-993a426fbf0a'],['عسل ومنتجات يمنية','1587049352846-4a222e784d38']];
+const seedStores=[
+{id:'s1',name:'مناحل ألحان',cat:'عسل ومنتجات يمنية',img:U('1587049352846-4a222e784d38'),city:'سيئون',rate:4.9},
+{id:'s2',name:'متجر أناقتك',cat:'الملابس والأزياء',img:U('1441986300917-64674bd600d8'),city:'عدن',rate:4.7},
+{id:'s3',name:'تك زون',cat:'الإلكترونيات والأجهزة الذكية',img:U('1498049794561-7780e7231661'),city:'صنعاء',rate:4.8},
+{id:'s4',name:'متجر الذوق',cat:'منتجات التجميل والعناية',img:U('1596462502278-27bfdc403348'),city:'المكلا',rate:4.6},
+{id:'s5',name:'فخامتك',cat:'تجارة الجملة',img:U('1515562141207-7a88fb7ce338'),city:'صنعاء',rate:4.5},
+{id:'s6',name:'هلا ستور',cat:'الرياضة واللياقة',img:U('1542291026-7eec264c27ff'),city:'تعز',rate:4.7}];
+const P=(id,name,store,cat,img,price,old,rate,sold,ship,desc)=>({id,name,store,cat,img:U(img),price,old,rate,sold,ship,desc,stock:25});
+const seedProducts=[
+P(1,'عسل سدر حضرمي أصلي — كيلو كامل','s1','عسل ومنتجات يمنية','1587049352846-4a222e784d38',45000,55000,4.9,320,'سيئون','عسل سدر فاخر من مناحل وادي حضرموت، فحص وتذوق قبل الشراء.'),
+P(2,'سماعة لاسلكية ذكية بعلبة شحن سريع','s3','إلكترونيات','1505740420928-5e560c06d30e',12950,18000,4.6,540,'صنعاء','صوت نقي وبطارية تدوم ٣٠ ساعة مع علبة الشحن.'),
+P(3,'حقيبة يد نسائية أنيقة بسلسلة ذهبية','s2','حقائب','1584917865442-de89df76afd3',21500,28000,4.8,210,'عدن','حقيبة عملية بخامة ممتازة تناسب السهرات والمشاوير.'),
+P(4,'عطر عود فاخر — ثبات يدوم طوال اليوم','s4','عطور','1541643600914-78b084683601',18900,24000,4.7,430,'المكلا','عطر شرقي فاخر بمزيج العود والعنبر، ١٠٠ مل.'),
+P(5,'ساعة يد رجالية كلاسيكية بحزام جلد','s5','ساعات','1524592094714-0f0654e20314',32000,40000,4.5,150,'صنعاء','ساعة أنيقة مقاومة للماء مع علبة هدايا.'),
+P(6,'جاكيت جلدي رجالي مبطن بياقة كلاسيكية','s2','ملابس رجالية','1551028719-00167b16eac5',21250,0,4.4,98,'صنعاء','جاكيت شتوي دافئ بسحاب أمامي وخامة متينة.'),
+P(7,'خاتم مجوهرات ذهبي اللون للمناسبات','s5','مجوهرات وإكسسوارات','1515562141207-7a88fb7ce338',27500,35000,4.8,260,'عدن','لمعة ذهبية ثابتة لا تتغير، مع علبة أنيقة.'),
+P(8,'ملابس أطفال قطنية مريحة بعدة ألوان','s2','ملابس أطفال','1519238263530-99bdd11df2ea',9500,12000,4.6,380,'تعز','قماش قطني ناعم مناسب لبشرة الأطفال.'),
+P(9,'بخور عدني فاخر بعطر العود والعنبر','s1','بخور','1615634260167-c8cdede054de',20000,25000,4.9,610,'الشحر','بخور علبة هدايا، ثبات يدوم أيامًا في المجلس والملابس.'),
+P(10,'أدوات مطبخ عملية للحوض والتصريف','s6','أدوات منزلية','1584622650111-993a426fbf0a',1520,2500,4.3,920,'صنعاء','أدوات عملية لتصريف الماء وتنظيم المطبخ بسهولة.'),
+P(11,'حذاء رياضي خفيف للمشي والجري','s6','أحذية','1542291026-7eec264c27ff',16800,21000,4.7,470,'تعز','نعل مرن مريح طوال اليوم، مقاسات ٤٠–٤٥.'),
+P(12,'قهوة يمنية مطرية محمصة طازجة — نصف كيلو','s1','عسل ومنتجات يمنية','1447933601403-0c6688de566e',12000,0,4.9,705,'المكلا','بن يمني أصلي، حب كامل أو مطحون حسب طلبك.'),
+P(13,'فستان نسائي أنيق للمناسبات','s2','ملابس نسائية','1595777457583-95e059d581b8',34000,42000,4.8,175,'عدن','تصميم راقٍ وخامة مريحة بعدة مقاسات.'),
+P(14,'خلاط كهربائي منزلي بقوة عالية','s3','أجهزة منزلية','1570222094114-d054a817e56b',28500,36000,4.6,230,'صنعاء','خلاط سريع بشفرات ستانلس ووعاء كبير للعائلة.'),
+P(15,'مجموعة عناية ومكياج متكاملة','s4','العناية الشخصية','1596462502278-27bfdc403348',14750,19000,4.7,515,'المكلا','ألوان ثابتة وخفيفة على البشرة للاستخدام اليومي.'),
+P(16,'ساعة ذكية بشاشة لمس وتتبع نشاط','s3','إلكترونيات','1546868871-7041f2a55e12',24900,32000,4.5,365,'صنعاء','إشعارات وقياس خطوات ونبض وبطارية طويلة.')];
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+let stores=load('alhan3-stores',seedStores),products=load('alhan3-products',seedProducts);
+let cart=load('alhan3-cart',load('alhan2-cart',{})),favs=load('alhan3-favs',load('alhan2-favs',[])),orders=load('alhan3-orders',load('alhan2-orders',[]));
+let user=load('alhan3-user',null),view='home',cat='الكل',query='',sort='new',priceRange=[0,1e9],storeFilter=null,authMode='login',afterAuth=null,authMsg='';
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en')+' ر.ي',storeOf=p=>stores.find(s=>s.id==p.store)||{name:'ألحان',img:U('1441986300917-64674bd600d8')};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function save(){[['alhan3-stores',stores],['alhan3-products',products],['alhan3-cart',cart],['alhan3-favs',favs],['alhan3-orders',orders],['alhan3-user',user]].forEach(([k,v])=>localStorage.setItem(k,JSON.stringify(v)));badges()}
+function badges(){let n=Object.values(cart).reduce((a,b)=>a+b,0);$('cartBadge').hidden=!n;$('cartBadge').textContent=n;$('favBadge').hidden=!favs.length;$('favBadge').textContent=favs.length;$('accountBtn').textContent=user?('👤 '+(user.name||user.email.split('@')[0])):'تسجيل الدخول'}
+function toast(m){document.querySelectorAll('.toast').forEach(t=>t.remove());let t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3000)}
+const NAV=[['home','الرئيسية'],['products','المنتجات'],['stores','المتاجر'],['offers','العروض'],['orders','طلباتي'],['about','من نحن'],['seller','ابدأ رحلتك كبائع']];
+function renderNav(){$('nav').innerHTML=NAV.map(n=>'<button class="'+(view==n[0]?'on':'')+'" onclick="go(\''+n[0]+'\')">'+n[1]+'</button>').join('')}
+function go(v){if((v=='checkout'||v=='seller')&&!user){afterAuth=v;view='auth';toast('سجّل دخولك أو أنشئ حسابًا أولًا 👤')}else view=v;if(v=='products')storeFilter=null;renderNav();render();scrollTo({top:0,behavior:'smooth'})}
+function doSearch(){query=$('q').value.trim();view='products';storeFilter=null;renderNav();render()}
+$('q').addEventListener('keydown',e=>{if(e.key=='Enter')doSearch()});
+const imgTag=(src,alt,cls='')=>'<img class="'+cls+'" src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy" onerror="this.onerror=null;this.src=\''+U('1441986300917-64674bd600d8')+'\'">';
+function card(p){let off=p.old?Math.round((1-p.price/p.old)*100):0;return '<article class="card"><div class="pimg" onclick="detail('+p.id+')">'+imgTag(p.img,p.name)+(off?'<span class="off">خصم '+off+'٪</span>':'')+'</div>'
++'<button class="fav '+(favs.includes(p.id)?'on':'')+'" onclick="fav('+p.id+')" aria-label="المفضلة">'+(favs.includes(p.id)?'♥':'♡')+'</button>'
++'<div class="cbody"><span class="store" onclick="openStore(\''+p.store+'\')">'+esc(storeOf(p).name)+'</span><div class="pname" onclick="detail('+p.id+')">'+esc(p.name)+'</div>'
++'<div class="rate">★ '+p.rate+' <span class="ship">· بيع '+p.sold+'</span></div><div class="price">'+fmt(p.price)+(p.old?' <s>'+fmt(p.old)+'</s>':'')+'</div>'
++'<div class="ship" style="margin-bottom:12px">يُشحن من '+esc(p.ship)+' · الدفع عند الاستلام</div><button class="add" onclick="addCart('+p.id+',1)">🛍️ أضف إلى السلة</button></div></article>'}
+function filtered(){let list=products.filter(p=>(cat=='الكل'||p.cat==cat)&&p.price>=priceRange[0]&&p.price<=priceRange[1]&&(!storeFilter||p.store==storeFilter)&&(!query||(p.name+p.cat+storeOf(p).name).toLowerCase().includes(query.toLowerCase())));
+return [...list].sort((a,b)=>sort=='low'?a.price-b.price:sort=='high'?b.price-a.price:sort=='rate'?b.rate-a.rate:sort=='sold'?b.sold-a.sold:b.id-a.id)}
+const catsHTML=()=>'<div class="cats">'+CATS.map(c=>'<button class="cat '+(cat==c[0]?'on':'')+'" onclick="cat=\''+c[0]+'\';view=\'products\';storeFilter=null;renderNav();render()">'+imgTag(U(c[1]),c[0])+c[0]+'</button>').join('')+'</div>';
+const storesHTML=()=>'<div class="stores">'+stores.map(s=>'<div class="storecard" onclick="openStore(\''+s.id+'\')">'+imgTag(s.img,s.name,'cover')+imgTag(s.img,s.name,'av')+'<h3>'+esc(s.name)+' ✔</h3><p>'+esc(s.cat)+'</p><p>📍 '+esc(s.city)+' · ★ '+s.rate+'</p><p>'+products.filter(p=>p.store==s.id).length+' منتج</p></div>').join('')+'</div>';
+const toolbar=()=>'<div class="toolbar"><b>ترتيب النتائج:</b>'+[['new','الأحدث'],['low','الأقل سعراً'],['high','الأعلى سعراً'],['rate','الأعلى تقييماً'],['sold','الأكثر مبيعاً']].map(s=>'<button class="chip '+(sort==s[0]?'on':'')+'" onclick="sort=\''+s[0]+'\';render()">'+s[1]+'</button>').join('')+'</div>';
+function render(){let app=$('app');badges();
+if(view=='home'){app.innerHTML='<h2 class="sec">بوابات السوق</h2><p class="sub">اختر قسماً لتضييق الجولة</p>'+catsHTML()
++'<h2 class="sec">✨ مخصّص لك</h2><p class="sub">بناءً على اهتماماتك</p><div class="grid">'+[...products].sort((a,b)=>b.rate-a.rate).slice(0,4).map(card).join('')+'</div>'
++'<h2 class="sec">🏪 متاجر مميزة</h2><p class="sub">بائعون موثوقون ومُتحقّق منهم في اليمن</p>'+storesHTML()
++'<h2 class="sec">🔥 عروض اليوم</h2><p class="sub">خصومات تتجدد كل يوم</p><div class="grid">'+products.filter(p=>p.old).slice(0,4).map(card).join('')+'</div>'
++'<div class="cta"><div><h2>تصنع شيئاً يستحق أن يُرى؟</h2><p>افتح متجرك في سوق ألحان خلال دقائق بلا رسوم تأسيس، وأدر منتجاتك وطلباتك من مكان واحد.<br>✔ حساب بائع مجاني &nbsp; ✔ الدفع عند الاستلام &nbsp; ✔ توصيل لكل المدن</p></div><button onclick="go(\'seller\')">افتح متجرك الآن</button></div>'}
+else if(view=='products'||view=='offers'){let list=view=='offers'?filtered().filter(p=>p.old):filtered();
+app.innerHTML='<h2 class="sec">'+(view=='offers'?'🔥 العروض':storeFilter?'🏪 '+esc((stores.find(s=>s.id==storeFilter)||{}).name||'المتجر'):'🛍️ المنتجات')+'</h2><p class="sub">'+list.length+' منتج'+(query?' لبحث «'+esc(query)+'»':'')+'</p>'
++'<div class="layout"><aside class="filters"><h3>تصفية النتائج</h3><h3>✦ نطاق السعر</h3>'
++[[0,10000,'حتى ١٠ آلاف'],[10000,30000,'١٠ – ٣٠ ألف'],[30000,100000,'٣٠ – ١٠٠ ألف'],[0,1e9,'الكل']].map(r=>'<label><input type="radio" name="pr" '+(priceRange[0]==r[0]&&priceRange[1]==r[1]?'checked':'')+' onclick="priceRange=['+r[0]+','+r[1]+'];render()"> '+r[2]+' ر.ي</label>').join('')
++'<h3>✦ الأقسام</h3>'+CATS.map(c=>'<label><input type="radio" name="ct" '+(cat==c[0]?'checked':'')+' onclick="cat=\''+c[0]+'\';render()"> '+c[0]+'</label>').join('')+'</aside>'
++'<div>'+toolbar()+(list.length?'<div class="grid">'+list.map(card).join('')+'</div>':'<div class="empty"><div class="e">🔍</div>لا منتجات مطابقة — غيّر التصفية أو البحث</div>')+'</div></div>'}
+else if(view=='stores')app.innerHTML='<h2 class="sec">🏪 المتاجر</h2><p class="sub">كل متاجر ألحان الموثوقة في اليمن</p>'+storesHTML();
+else if(view=='favs'){let list=products.filter(p=>favs.includes(p.id));app.innerHTML='<h2 class="sec">♡ المفضلة</h2><p class="sub">'+list.length+' منتج محفوظ</p>'+(list.length?'<div class="grid">'+list.map(card).join('')+'</div>':'<div class="empty"><div class="e">♡</div>مفضلتك فارغة — اضغط القلب على أي منتج</div>')}
+else if(view=='cart')renderCart();else if(view=='checkout')renderCheckout();else if(view=='orders')renderOrders();
+else if(view=='seller')renderSeller();else if(view=='auth')renderAuth();else if(view=='account')renderAccount();
+else if(view=='about')app.innerHTML='<h2 class="sec">من نحن</h2><div class="panel"><p style="font-size:18px;line-height:2">ألحان منصة تجارة إلكترونية يمنية تجمع المتاجر والمنتجات في سوق واحد: أنشئ حسابك، تسوّق من بائعين موثوقين، ادفع عند الاستلام، وتتبّع طلباتك أينما كنت في اليمن. وللباعة: افتح متجرك مجانًا وأدر منتجاتك وطلباتك بسهولة.</p><button class="ghost" onclick="go(\'seller\')">ابدأ رحلتك كبائع</button></div>';
+}
+const cartItems=()=>Object.entries(cart).map(([id,q])=>({p:products.find(x=>x.id==id),q})).filter(x=>x.p);
+const cartTotal=()=>cartItems().reduce((a,x)=>a+x.p.price*x.q,0);
+const shipFee=sub=>!sub?0:sub>=50000?0:2000;
+function renderCart(){let items=cartItems();if(!items.length){$('app').innerHTML='<h2 class="sec">🛍️ سلة التسوق</h2><div class="empty"><div class="e">🛍️</div>سلتك فارغة<br><br><button class="ghost" onclick="go(\'products\')">تصفح المنتجات</button></div>';return}
+let sub=cartTotal(),ship=shipFee(sub);
+$('app').innerHTML='<h2 class="sec">🛍️ سلة التسوق</h2><p class="sub">'+items.length+' منتج · التوصيل إلى '+esc($('city').value)+'</p><div class="layout" style="grid-template-columns:1fr 340px"><div class="panel">'
++items.map(x=>'<div class="cartitem">'+imgTag(x.p.img,x.p.name)+'<div style="flex:1"><span class="store">'+esc(storeOf(x.p).name)+'</span><div class="pname" style="min-height:0">'+esc(x.p.name)+'</div><div class="ship">يُشحن من '+esc(x.p.ship)+'</div><b>'+fmt(x.p.price)+'</b></div>'
++'<div class="qty"><button aria-label="إنقاص" onclick="setQty('+x.p.id+','+(x.q-1)+')">−</button><b>'+x.q+'</b><button aria-label="زيادة" onclick="setQty('+x.p.id+','+(x.q+1)+')">+</button></div>'
++'<button class="ghost" style="padding:9px 14px" aria-label="حذف" onclick="setQty('+x.p.id+',0)">🗑️</button></div>').join('')+'</div>'
++'<div class="panel totals"><h3>ملخص الطلب</h3>المجموع الفرعي: <b>'+fmt(sub)+'</b><br>التوصيل: <b>'+(ship?fmt(ship):'مجاني 🎉')+'</b>'+(ship?'<br><span class="ship">أضف '+fmt(50000-sub)+' ليصبح التوصيل مجانيًا</span>':'')+'<br><span class="grand">الإجمالي: '+fmt(sub+ship)+'</span><br><span class="ship">الدفع عند الاستلام متاح</span><button class="bigbtn" onclick="go(\'checkout\')">إتمام الطلب ←</button><button class="ghost" style="width:100%;margin-top:10px" onclick="go(\'products\')">متابعة التسوق</button></div></div>'}
+function renderCheckout(){let sub=cartTotal(),ship=shipFee(sub);if(!sub){view='cart';render();return}
+$('app').innerHTML='<h2 class="sec">📦 إتمام الطلب</h2><p class="sub">الإجمالي '+fmt(sub+ship)+' شامل التوصيل · حساب '+esc(user.email)+'</p><div class="panel" style="max-width:640px"><form onsubmit="return placeOrder(event)">'
++'<div class="fld"><label>الاسم الكامل</label><input name="name" required value="'+esc(user.name||'')+'" placeholder="مثال: أحمد الحضرمي"></div>'
++'<div class="fld"><label>رقم الهاتف</label><input name="phone" required pattern="[0-9+ ]{9,15}" value="'+esc(user.phone||'')+'" placeholder="7xxxxxxxx"></div>'
++'<div class="fld"><label>المدينة</label><select name="city">'+['حضرموت — المكلا','حضرموت — سيئون','عدن','صنعاء','تعز','الحديدة','مأرب','أخرى'].map(c=>'<option '+(c.startsWith($('city').value)?'selected':'')+'>'+c+'</option>').join('')+'</select></div>'
++'<div class="fld"><label>العنوان بالتفصيل</label><input name="addr" required placeholder="الحي، الشارع، أقرب معلم"></div>'
++'<div class="fld"><label>طريقة الدفع</label><select name="pay"><option>الدفع عند الاستلام 💵</option><option>تحويل بنكي / محفظة إلكترونية 📱</option></select></div>'
++'<div class="fld"><label>ملاحظات (اختياري)</label><textarea name="notes" rows="2"></textarea></div>'
++'<button class="bigbtn">تأكيد الطلب — '+fmt(sub+ship)+'</button></form></div>'}
+function placeOrder(e){e.preventDefault();let f=new FormData(e.target),sub=cartTotal(),ship=shipFee(sub);
+let o={no:'ALH-'+Date.now().toString().slice(-6),uid:user.uid,email:user.email,date:new Date().toLocaleDateString('ar'),name:f.get('name'),phone:f.get('phone'),city:f.get('city'),addr:f.get('addr'),pay:f.get('pay'),items:cartItems().map(x=>({name:x.p.name,q:x.q,price:x.p.price,img:x.p.img})),total:sub+ship,status:0};
+orders.unshift(o);cart={};save();view='orders';renderNav();render();toast('تم استلام طلبك '+o.no+' 🎉');return false}
+function renderOrders(){let ST=['تم الاستلام','قيد التجهيز','في الطريق إليك','تم التوصيل'],mine=user?orders.filter(o=>!o.uid||o.uid==user.uid):orders;
+$('app').innerHTML='<h2 class="sec">📦 طلباتي — سجل الطلبات وتتبعها</h2><p class="sub">'+mine.length+' طلب'+(user?' لحساب '+esc(user.email):' — سجّل دخولك لربط طلباتك بحسابك')+'</p>'
++(mine.length?mine.map(o=>'<div class="order"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><b>طلب '+o.no+'</b><span class="ship">'+o.date+' · '+esc(o.city)+' · '+esc(o.pay)+'</span><b style="color:var(--gd)">'+fmt(o.total)+'</b></div>'
++'<div class="steps">'+ST.map((s,j)=>'<div class="step '+(j<=o.status?'done':'')+'">'+s+'</div>').join('')+'</div>'
++o.items.map(x=>'<div style="display:flex;gap:10px;align-items:center;margin:8px 0">'+(x.img?imgTag(x.img,x.name):'')+'<span>'+esc(x.name)+' × '+x.q+' — '+fmt(x.price*x.q)+'</span></div>').join('').replaceAll('<img ','<img style="width:46px;height:46px;object-fit:cover;border-radius:10px" ')
++'</div>').join(''):'<div class="empty"><div class="e">📦</div>لا طلبات بعد — تسوّق وسيظهر طلبك هنا مع تتبعه<br><br><button class="ghost" onclick="go(\'products\')">تصفح المنتجات</button></div>')}
+function renderSeller(){let mine=stores.filter(s=>s.owner==user.uid);
+$('app').innerHTML='<h2 class="sec">🏪 ابدأ رحلتك كبائع</h2><p class="sub">حساب '+esc(user.email)+' · '+(mine.length?'لديك '+mine.length+' متجر':'افتح متجرك مجانًا ثم أضف منتجاتك')+'</p><div class="layout" style="grid-template-columns:1fr 1fr">'
++'<div class="panel"><h3>١) افتح متجرك</h3><form onsubmit="return openStoreForm(event)"><div class="fld"><label>اسم المتجر</label><input name="name" required placeholder="مثال: متجر النور"></div>'
++'<div class="fld"><label>مجال المتجر</label><select name="cat">'+CATS.slice(1).map(c=>'<option>'+c[0]+'</option>').join('')+'</select></div>'
++'<div class="fld"><label>المدينة</label><input name="city" required placeholder="المكلا"></div><button class="bigbtn">افتح متجرك الآن</button></form></div>'
++'<div class="panel"><h3>٢) أضف منتجًا</h3><form onsubmit="return addProduct(event)"><div class="fld"><label>المتجر</label><select name="store">'+stores.map(s=>'<option value="'+s.id+'" '+(mine[0]&&s.id==mine[0].id?'selected':'')+'>'+esc(s.name)+'</option>').join('')+'</select></div>'
++'<div class="fld"><label>اسم المنتج</label><input name="name" required></div>'
++'<div class="fld"><label>القسم</label><select name="cat">'+CATS.slice(1).map(c=>'<option>'+c[0]+'</option>').join('')+'</select></div>'
++'<div class="fld"><label>السعر (ر.ي)</label><input name="price" type="number" min="100" required></div>'
++'<div class="fld"><label>رابط صورة المنتج (اختياري)</label><input name="img" type="url" placeholder="https://..."></div>'
++'<div class="fld"><label>وصف المنتج</label><textarea name="desc" rows="2"></textarea></div><button class="bigbtn">نشر المنتج</button></form></div></div>'}
+function openStoreForm(e){e.preventDefault();let f=new FormData(e.target),cat=f.get('cat'),ci=CATS.find(c=>c[0]==cat);
+stores.push({id:'s'+Date.now(),owner:user.uid,name:f.get('name'),cat,img:U(ci?ci[1]:CATS[0][1]),city:f.get('city'),rate:5});save();toast('مبروك! افتُتح متجرك 🎉 أضف منتجاتك الآن');render();return false}
+function addProduct(e){e.preventDefault();let f=new FormData(e.target),s=stores.find(x=>x.id==f.get('store')),ci=CATS.find(c=>c[0]==f.get('cat'));
+products.unshift({id:Date.now(),name:f.get('name'),store:s.id,cat:f.get('cat'),img:f.get('img')||U(ci?ci[1]:CATS[0][1]),price:Number(f.get('price')),old:0,rate:5,sold:0,ship:s.city,desc:f.get('desc')||'',stock:10});save();toast('نُشر منتجك في ألحان 🎉');go('products');return false}
+function openStore(id){storeFilter=id;query='';cat='الكل';view='products';renderNav();render();scrollTo({top:0})}
+function addCart(id,q){cart[id]=Math.min(99,(cart[id]||0)+q);save();toast('أُضيف إلى سلة التسوق 🛍️')}
+function setQty(id,q){if(q<=0)delete cart[id];else cart[id]=Math.min(99,q);save();render()}
+function fav(id){favs=favs.includes(id)?favs.filter(x=>x!=id):[...favs,id];save();render()}
+function detail(id){let p=products.find(x=>x.id==id);$('modal').innerHTML='<div class="modal" onclick="if(event.target==this)closeModal()"><div class="mbox"><button class="x" onclick="closeModal()" aria-label="إغلاق">✕</button>'
++'<div class="pimg" style="border-radius:20px;height:330px">'+imgTag(p.img,p.name)+'</div>'
++'<p class="store" style="margin-top:16px" onclick="closeModal();openStore(\''+p.store+'\')">🏪 '+esc(storeOf(p).name)+' ✔</p>'
++'<h2 style="margin:4px 0">'+esc(p.name)+'</h2><div class="rate">★ '+p.rate+' <span class="ship">· بيع '+p.sold+' · يُشحن من '+esc(p.ship)+' · متوفر</span></div>'
++'<p style="line-height:1.9">'+esc(p.desc)+'</p><div class="price">'+fmt(p.price)+(p.old?' <s>'+fmt(p.old)+'</s>':'')+'</div>'
++'<p class="ship">🚚 توصيل لكل المدن · 💵 الدفع عند الاستلام · ↩️ إرجاع خلال ٢٤ ساعة</p>'
++'<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="add" style="flex:1;margin:0" onclick="addCart('+p.id+',1)">🛍️ أضف إلى السلة</button>'
++'<button class="ghost" onclick="addCart('+p.id+',1);closeModal();go(\'checkout\')">اشترِ الآن</button></div></div></div>'}
+function closeModal(){$('modal').innerHTML=''}
+/* ===== حسابات Firebase الحقيقية ===== */
+const FBKEY='AIzaSyBCHJomYABqNfQbZ0qKsHF0qeTj77yZEfE';
+async function fb(path,body){let r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:'+path+'?key='+FBKEY,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let d=await r.json();if(!r.ok)throw new Error(d.error?.message||'ERROR');return d}
+const AUTH_ERR={'EMAIL_EXISTS':'هذا البريد مسجل مسبقًا — سجّل دخولك بدل إنشاء حساب','INVALID_LOGIN_CREDENTIALS':'البريد أو كلمة المرور غير صحيحة','EMAIL_NOT_FOUND':'لا يوجد حساب بهذا البريد','INVALID_PASSWORD':'كلمة المرور غير صحيحة','WEAK_PASSWORD : Password should be at least 6 characters':'كلمة المرور يجب أن تكون ٦ أحرف على الأقل','INVALID_EMAIL':'صيغة البريد الإلكتروني غير صحيحة','TOO_MANY_ATTEMPTS_TRY_LATER':'محاولات كثيرة — انتظر قليلًا ثم حاول مجددًا','USER_DISABLED':'هذا الحساب موقوف — تواصل مع الدعم'};
+function renderAuth(){if(user){view='account';render();return}
+$('app').innerHTML='<div class="authwrap"><div class="authside"><h2>أهلًا بك في ألحان 💚</h2><p>حساب واحد للتسوق والبيع في اليمن:</p><ul><li>🛍️ سلة وطلبات محفوظة بحسابك</li><li>📦 تتبع طلباتك خطوة بخطوة</li><li>🏪 افتح متجرك وبِع منتجاتك</li><li>💵 الدفع عند الاستلام</li></ul></div>'
++'<div class="authform"><div class="authtabs"><button class="'+(authMode=='login'?'on':'')+'" onclick="authMode=\'login\';authMsg=\'\';render()">تسجيل الدخول</button><button class="'+(authMode=='register'?'on':'')+'" onclick="authMode=\'register\';authMsg=\'\';render()">إنشاء حساب</button></div>'
++(authMsg?'<div class="'+(authMsg.startsWith('✔')?'ok':'err')+'">'+esc(authMsg)+'</div>':'')
++(authMode=='register'
+?'<form onsubmit="return doRegister(event)"><div class="fld"><label>الاسم الكامل</label><input name="name" required autocomplete="name" placeholder="مثال: أحمد الحضرمي"></div>'
++'<div class="fld"><label>البريد الإلكتروني</label><input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div>'
++'<div class="fld"><label>رقم الهاتف</label><input name="phone" pattern="[0-9+ ]{9,15}" autocomplete="tel" placeholder="7xxxxxxxx"></div>'
++'<div class="fld"><label>المدينة</label><select name="city"><option>حضرموت</option><option>عدن</option><option>صنعاء</option><option>تعز</option><option>الحديدة</option><option>مأرب</option><option>أخرى</option></select></div>'
++'<div class="fld"><label>نوع الحساب</label><div class="roles"><label><input type="radio" name="role" value="عميل" checked> 🛍️ عميل<br><small>أتسوق وأطلب</small></label><label><input type="radio" name="role" value="بائع"> 🏪 بائع<br><small>أفتح متجرًا وأبيع</small></label></div></div>'
++'<div class="fld"><label>كلمة المرور (٦ أحرف على الأقل)</label><input name="password" type="password" required minlength="6" autocomplete="new-password"></div>'
++'<div class="fld"><label>تأكيد كلمة المرور</label><input name="password2" type="password" required minlength="6" autocomplete="new-password"></div>'
++'<label style="font-weight:600"><input type="checkbox" required style="width:auto"> أوافق على شروط الاستخدام وسياسة الخصوصية</label>'
++'<button class="bigbtn" id="authBtn">إنشاء حسابي مجانًا</button></form><p class="sub" style="text-align:center;margin-top:16px">لديك حساب؟ <a href="#" style="color:var(--gd);font-weight:900" onclick="authMode=\'login\';render();return false">سجّل دخولك</a></p>'
+:'<form onsubmit="return doLogin(event)"><div class="fld"><label>البريد الإلكتروني</label><input name="email" type="email" required autocomplete="email" placeholder="name@example.com"></div>'
++'<div class="fld"><label>كلمة المرور</label><input name="password" type="password" required autocomplete="current-password"></div>'
++'<button class="bigbtn" id="authBtn">تسجيل الدخول</button></form>'
++'<p class="sub" style="text-align:center;margin-top:16px"><a href="#" style="color:var(--gd);font-weight:800" onclick="return forgot()">نسيت كلمة المرور؟</a> · جديد في ألحان؟ <a href="#" style="color:var(--gd);font-weight:900" onclick="authMode=\'register\';render();return false">أنشئ حسابًا</a></p>')
++'</div></div>'}
+async function doRegister(e){e.preventDefault();let f=new FormData(e.target);
+if(f.get('password')!=f.get('password2')){authMsg='كلمتا المرور غير متطابقتين';render();return false}
+$('authBtn').disabled=true;$('authBtn').textContent='جارٍ إنشاء حسابك...';
+try{let d=await fb('signUp',{email:f.get('email').trim(),password:f.get('password'),returnSecureToken:true});
+await fb('update',{idToken:d.idToken,displayName:f.get('name'),returnSecureToken:false}).catch(()=>{});
+fb('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:d.idToken}).catch(()=>{});
+user={uid:d.localId,email:d.email,name:f.get('name'),phone:f.get('phone'),city:f.get('city'),role:f.get('role'),token:d.idToken,verified:false};
+orders.forEach(o=>{if(!o.uid)o.uid=user.uid});save();authMsg='';toast('أهلًا بك في ألحان يا '+user.name+' 🎉 أرسلنا رابط تأكيد إلى بريدك');
+go(afterAuth||(user.role=='بائع'?'seller':'account'));afterAuth=null;
+}catch(err){authMsg=AUTH_ERR[err.message]||'تعذر إنشاء الحساب — تحقق من اتصالك وحاول مجددًا';render()}return false}
+async function doLogin(e){e.preventDefault();let f=new FormData(e.target);$('authBtn').disabled=true;$('authBtn').textContent='جارٍ تسجيل الدخول...';
+try{let d=await fb('signInWithPassword',{email:f.get('email').trim(),password:f.get('password'),returnSecureToken:true});
+let prev=load('alhan3-profile-'+d.localId,{});
+user={uid:d.localId,email:d.email,name:d.displayName||prev.name||'',phone:prev.phone||'',city:prev.city||'',role:prev.role||'عميل',token:d.idToken,verified:!!d.emailVerified};
+orders.forEach(o=>{if(!o.uid)o.uid=user.uid});save();authMsg='';toast('مرحبًا بعودتك'+(user.name?' يا '+user.name:'')+' 👋');
+go(afterAuth||'account');afterAuth=null;
+}catch(err){authMsg=AUTH_ERR[err.message]||'تعذر تسجيل الدخول — تحقق من بياناتك واتصالك';render()}return false}
+async function forgot(){let email=prompt('أدخل بريدك الإلكتروني لإرسال رابط استعادة كلمة المرور:');if(!email)return false;
+try{await fb('sendOobCode',{requestType:'PASSWORD_RESET',email:email.trim()});authMsg='✔ أرسلنا رابط استعادة كلمة المرور إلى '+email}catch(err){authMsg=AUTH_ERR[err.message]||'تعذر إرسال الرابط — تأكد من البريد'}render();return false}
+function renderAccount(){if(!user){view='auth';render();return}let mine=orders.filter(o=>!o.uid||o.uid==user.uid);
+$('app').innerHTML='<h2 class="sec">👤 حسابي</h2><div class="panel"><div class="profilehead"><div class="bigav">'+esc((user.name||user.email)[0].toUpperCase())+'</div>'
++'<div><h2 style="margin:0">'+esc(user.name||'مستخدم ألحان')+'</h2><p class="sub" style="margin:4px 0">'+esc(user.email)+(user.verified?' ✔ بريد مؤكد':' · <a href="#" style="color:var(--gd);font-weight:800" onclick="return resendVerify()">تأكيد البريد</a>')+'</p>'
++'<p class="sub" style="margin:0">'+(user.role=='بائع'?'🏪 حساب بائع':'🛍️ حساب عميل')+(user.city?' · 📍 '+esc(user.city):'')+(user.phone?' · 📱 '+esc(user.phone):'')+'</p></div>'
++'<button class="ghost" style="margin-right:auto" onclick="logout()">تسجيل الخروج</button></div></div>'
++'<div class="statgrid"><div class="stat"><b>'+mine.length+'</b>طلب</div><div class="stat"><b>'+favs.length+'</b>في المفضلة</div><div class="stat"><b>'+Object.values(cart).reduce((a,b)=>a+b,0)+'</b>في السلة</div><div class="stat"><b>'+stores.filter(s=>s.owner==user.uid).length+'</b>متجر لي</div></div>'
++'<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="ghost" onclick="go(\'orders\')">📦 طلباتي وتتبعها</button><button class="ghost" onclick="go(\'favs\')">♡ المفضلة</button><button class="ghost" onclick="go(\'cart\')">🛍️ سلة التسوق</button><button class="ghost" onclick="go(\'seller\')">🏪 '+(user.role=='بائع'?'متجري ومنتجاتي':'افتح متجرًا كبائع')+'</button></div>'}
+async function resendVerify(){try{await fb('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:user.token});toast('أرسلنا رابط تأكيد جديد إلى '+user.email+' ✉️')}catch(e){toast('انتهت الجلسة — سجّل دخولك مجددًا لتأكيد البريد')}return false}
+function logout(){localStorage.setItem('alhan3-profile-'+user.uid,JSON.stringify({name:user.name,phone:user.phone,city:user.city,role:user.role}));user=null;save();toast('تم تسجيل خروجك — إلى اللقاء 👋');go('home')}
+renderNav();render();badges();
+</script>
+</body>
+</html>
