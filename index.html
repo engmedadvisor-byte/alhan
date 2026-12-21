@@ -79,9 +79,9 @@ footer{background:#0b2417;color:#cfe8d8;margin-top:60px}.fin{max-width:1280px;ma
 <div id="modal"></div>
 <script>
 const U=id=>'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w=800&q=80';
-const CATS=[['الكل','1441986300917-64674bd600d8'],['حقائب','1584917865442-de89df76afd3'],['ملابس نسائية','1595777457583-95e059d581b8'],['عطور','1541643600914-78b084683601'],['ساعات','1524592094714-0f0654e20314'],['ملابس رجالية','1551028719-00167b16eac5'],['مجوهرات وإكسسوارات','1515562141207-7a88fb7ce338'],['ملابس أطفال','1519238263530-99bdd11df2ea'],['إلكترونيات','1505740420928-5e560c06d30e'],['بخور','1615634260167-c8cdede054de'],['أجهزة منزلية','1570222094114-d054a817e56b'],['أحذية','1542291026-7eec264c27ff'],['العناية الشخصية','1596462502278-27bfdc403348'],['أدوات منزلية','1584622650111-993a426fbf0a'],['عسل ومنتجات يمنية','1587049352846-4a222e784d38']];
+const CATS=[['الكل','1441986300917-64674bd600d8'],['حقائب','1584917865442-de89df76afd3'],['ملابس نسائية','1595777457583-95e059d581b8'],['عطور','1541643600914-78b084683601'],['ساعات','1524592094714-0f0654e20314'],['ملابس رجالية','1551028719-00167b16eac5'],['مجوهرات وإكسسوارات','1515562141207-7a88fb7ce338'],['ملابس أطفال','1519238263530-99bdd11df2ea'],['إلكترونيات','1505740420928-5e560c06d30e'],['بخور','1615634260167-c8cdede054de'],['أجهزة منزلية','1570222094114-d054a817e56b'],['أحذية','1542291026-7eec264c27ff'],['العناية الشخصية','1596462502278-27bfdc403348'],['أدوات منزلية','1584622650111-993a426fbf0a'],['عسل ومنتجات يمنية','1587049352851-8d4e89133924']];
 const seedStores=[
-{id:'s1',name:'مناحل ألحان',cat:'عسل ومنتجات يمنية',img:U('1587049352846-4a222e784d38'),city:'سيئون',rate:4.9},
+{id:'s1',name:'مناحل ألحان',cat:'عسل ومنتجات يمنية',img:U('1587049352851-8d4e89133924'),city:'سيئون',rate:4.9},
 {id:'s2',name:'متجر أناقتك',cat:'الملابس والأزياء',img:U('1441986300917-64674bd600d8'),city:'عدن',rate:4.7},
 {id:'s3',name:'تك زون',cat:'الإلكترونيات والأجهزة الذكية',img:U('1498049794561-7780e7231661'),city:'صنعاء',rate:4.8},
 {id:'s4',name:'متجر الذوق',cat:'منتجات التجميل والعناية',img:U('1596462502278-27bfdc403348'),city:'المكلا',rate:4.6},
@@ -89,7 +89,7 @@ const seedStores=[
 {id:'s6',name:'هلا ستور',cat:'الرياضة واللياقة',img:U('1542291026-7eec264c27ff'),city:'تعز',rate:4.7}];
 const P=(id,name,store,cat,img,price,old,rate,sold,ship,desc)=>({id,name,store,cat,img:U(img),price,old,rate,sold,ship,desc,stock:25});
 const seedProducts=[
-P(1,'عسل سدر حضرمي أصلي — كيلو كامل','s1','عسل ومنتجات يمنية','1587049352846-4a222e784d38',45000,55000,4.9,320,'سيئون','عسل سدر فاخر من مناحل وادي حضرموت، فحص وتذوق قبل الشراء.'),
+P(1,'عسل سدر حضرمي أصلي — كيلو كامل','s1','عسل ومنتجات يمنية','1587049352851-8d4e89133924',45000,55000,4.9,320,'سيئون','عسل سدر فاخر من مناحل وادي حضرموت، فحص وتذوق قبل الشراء.'),
 P(2,'سماعة لاسلكية ذكية بعلبة شحن سريع','s3','إلكترونيات','1505740420928-5e560c06d30e',12950,18000,4.6,540,'صنعاء','صوت نقي وبطارية تدوم ٣٠ ساعة مع علبة الشحن.'),
 P(3,'حقيبة يد نسائية أنيقة بسلسلة ذهبية','s2','حقائب','1584917865442-de89df76afd3',21500,28000,4.8,210,'عدن','حقيبة عملية بخامة ممتازة تناسب السهرات والمشاوير.'),
 P(4,'عطر عود فاخر — ثبات يدوم طوال اليوم','s4','عطور','1541643600914-78b084683601',18900,24000,4.7,430,'المكلا','عطر شرقي فاخر بمزيج العود والعنبر، ١٠٠ مل.'),
@@ -106,12 +106,12 @@ P(14,'خلاط كهربائي منزلي بقوة عالية','s3','أجهزة �
 P(15,'مجموعة عناية ومكياج متكاملة','s4','العناية الشخصية','1596462502278-27bfdc403348',14750,19000,4.7,515,'المكلا','ألوان ثابتة وخفيفة على البشرة للاستخدام اليومي.'),
 P(16,'ساعة ذكية بشاشة لمس وتتبع نشاط','s3','إلكترونيات','1546868871-7041f2a55e12',24900,32000,4.5,365,'صنعاء','إشعارات وقياس خطوات ونبض وبطارية طويلة.')];
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
-let stores=load('alhan3-stores',seedStores),products=load('alhan3-products',seedProducts);
+let stores=load('alhan4-stores',seedStores),products=load('alhan4-products',seedProducts);
 let cart=load('alhan3-cart',load('alhan2-cart',{})),favs=load('alhan3-favs',load('alhan2-favs',[])),orders=load('alhan3-orders',load('alhan2-orders',[]));
 let user=load('alhan3-user',null),view='home',cat='الكل',query='',sort='new',priceRange=[0,1e9],storeFilter=null,authMode='login',afterAuth=null,authMsg='';
 const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en')+' ر.ي',storeOf=p=>stores.find(s=>s.id==p.store)||{name:'ألحان',img:U('1441986300917-64674bd600d8')};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function save(){[['alhan3-stores',stores],['alhan3-products',products],['alhan3-cart',cart],['alhan3-favs',favs],['alhan3-orders',orders],['alhan3-user',user]].forEach(([k,v])=>localStorage.setItem(k,JSON.stringify(v)));badges()}
+function save(){[['alhan4-stores',stores],['alhan4-products',products],['alhan3-cart',cart],['alhan3-favs',favs],['alhan3-orders',orders],['alhan3-user',user]].forEach(([k,v])=>localStorage.setItem(k,JSON.stringify(v)));badges()}
 function badges(){let n=Object.values(cart).reduce((a,b)=>a+b,0);$('cartBadge').hidden=!n;$('cartBadge').textContent=n;$('favBadge').hidden=!favs.length;$('favBadge').textContent=favs.length;$('accountBtn').textContent=user?('👤 '+(user.name||user.email.split('@')[0])):'تسجيل الدخول'}
 function toast(m){document.querySelectorAll('.toast').forEach(t=>t.remove());let t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3000)}
 const NAV=[['home','الرئيسية'],['products','المنتجات'],['stores','المتاجر'],['offers','العروض'],['orders','طلباتي'],['about','من نحن'],['seller','ابدأ رحلتك كبائع']];
