@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألحان | منصة الموسيقى العربية</title>
+<meta name="description" content="ألحان — اكتشف المقامات والآلات والإيقاعات العربية واستمع إلى مقاطع تفاعلية.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Tahoma,Arial,sans-serif;background:#10091f;color:#fff;line-height:1.7}
+a{color:inherit;text-decoration:none}header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 6%;background:rgba(16,9,31,.88);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff22}
+.logo{font-size:32px;font-weight:900;color:#f5c451}.logo span{color:#b388ff}nav{display:flex;gap:22px;flex-wrap:wrap}nav a:hover{color:#f5c451}
+.hero{padding:90px 6% 70px;text-align:center;background:radial-gradient(circle at 50% 0,#5b2a86,transparent 55%),linear-gradient(160deg,#1b0f35,#10091f)}
+.hero h1{font-size:clamp(48px,9vw,96px);margin:0;color:#f5c451}.hero p{font-size:clamp(18px,3vw,26px);color:#e8ddff;max-width:820px;margin:18px auto}
+.btn{display:inline-block;background:#f5c451;color:#21103d;font-weight:800;border:0;border-radius:999px;padding:13px 28px;cursor:pointer;font-size:17px}.btn:hover{transform:translateY(-2px)}
+.stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:42px}.stat{background:#ffffff12;border:1px solid #ffffff22;border-radius:20px;padding:18px 30px;min-width:150px}.stat b{font-size:30px;color:#f5c451;display:block}
+section{padding:65px 6%}h2{font-size:38px;margin:0 0 12px}.sub{color:#cfc3ec;margin-top:0}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}input,select{padding:14px 18px;border-radius:999px;border:1px solid #ffffff33;background:#1d1236;color:#fff;font-size:16px}input{flex:1;min-width:240px}
+.chip{background:#2a1a4d;color:#fff;border:1px solid #ffffff33;border-radius:999px;padding:11px 22px;cursor:pointer;font-size:16px}.chip.on{background:#f5c451;color:#21103d;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}.card{background:linear-gradient(160deg,#2a1a4d,#1a0f33);border:1px solid #ffffff22;border-radius:24px;padding:26px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:#f5c45188}
+.icon{font-size:52px}.tag{display:inline-block;background:#f5c45122;color:#f5c451;border-radius:999px;padding:2px 14px;font-size:14px}.card h3{font-size:25px;margin:10px 0 4px}.card p{color:#d9cff5}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.play{background:#f5c451;color:#21103d;border:0;border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer}.fav{background:none;border:0;font-size:26px;cursor:pointer;color:#fff}.fav.on{color:#ff5c8a}
+.about{background:#170d2e}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}.box{background:#ffffff0d;border-radius:22px;padding:26px;border:1px solid #ffffff1f}
+footer{text-align:center;padding:38px 6% 110px;color:#bdaede;border-top:1px solid #ffffff1f}
+#player{position:fixed;bottom:18px;right:18px;left:18px;z-index:6;background:#241243f2;border:1px solid #f5c45166;border-radius:22px;padding:14px 22px;display:flex;justify-content:space-between;align-items:center;gap:14px;box-shadow:0 18px 50px #0009}
+#now{font-weight:800;color:#f5c451}.bars{display:flex;gap:4px;align-items:flex-end;height:28px}.bars i{width:6px;background:#f5c451;border-radius:4px;height:8px}.playing .bars i{animation:b .7s infinite alternate}.bars i:nth-child(2){animation-delay:.15s}.bars i:nth-child(3){animation-delay:.3s}.bars i:nth-child(4){animation-delay:.45s}@keyframes b{to{height:28px}}
+@media(max-width:640px){nav{display:none}#player{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#">♪ ألحان<span>.</span></a><nav><a href="#discover">اكتشف</a><a href="#maqam">المقامات</a><a href="#about">عن ألحان</a></nav><a class="btn" href="#discover">ابدأ الاستماع</a></header>
+<main>
+<div class="hero"><div style="font-size:64px">🎼</div><h1>ألحان</h1><p>منصتك العربية لاكتشاف المقامات والآلات والإيقاعات، والاستماع إلى مقاطع موسيقية تفاعلية تُعزف مباشرة في متصفحك.</p><a class="btn" href="#discover">🎧 اكتشف الألحان</a>
+<div class="stats"><div class="stat"><b>9</b>مقاطع تفاعلية</div><div class="stat"><b>4</b>مقامات عربية</div><div class="stat"><b>100%</b>مجاني</div></div></div>
+<section id="discover"><h2>اكتشف الألحان</h2><p class="sub">ابحث أو صفِّ حسب النوع، واضغط «استمع» لتشغيل المقطع، وقلبًا لحفظه في مفضلتك.</p>
+<div class="tools"><input id="q" type="search" placeholder="🔍 ابحث عن مقام أو آلة أو إيقاع..." aria-label="بحث"><select id="sort" aria-label="الترتيب"><option value="name">الترتيب: الاسم</option><option value="fav">المفضلة أولًا</option></select></div>
+<div class="tools" id="chips"></div><div class="grid" id="grid"></div><p id="empty" hidden>لا توجد نتائج مطابقة — جرّب كلمة أخرى.</p></section>
+<section id="maqam" class="about"><h2>المقامات العربية</h2><p class="sub">لكل مقام لونه وشعوره الخاص.</p><div class="cols">
+<div class="box"><h3>🌙 الحجاز</h3><p>مقام شرقي أصيل يوحي بالشجن والوقار، حاضر في الموشحات والابتهالات.</p></div>
+<div class="box"><h3>☀️ الراست</h3><p>سيد المقامات، متوازن ومشرق، وهو أساس كثير من الألحان العربية.</p></div>
+<div class="box"><h3>🌹 البياتي</h3><p>دافئ وحنون، يعبّر عن الحنين والعاطفة في الغناء العربي.</p></div>
+<div class="box"><h3>✨ الصبا</h3><p>رقيق ومؤثر، يلامس القلب بنغماته الحزينة العذبة.</p></div></div></section>
+<section id="about"><h2>عن ألحان</h2><p class="sub">نسخة متكاملة خفيفة وسريعة، تعمل على الهاتف والحاسوب دون تسجيل أو دفع.</p><div class="cols">
+<div class="box"><h3>🎧 استماع فوري</h3><p>مقاطع تُولَّد صوتيًا داخل المتصفح بتقنية Web Audio، دون ملفات ثقيلة.</p></div>
+<div class="box"><h3>❤️ مفضلة محفوظة</h3><p>اختياراتك تُحفظ على جهازك وتعود إليها في أي وقت.</p></div>
+<div class="box"><h3>🌍 متاح للجميع</h3><p>موقع عام يعمل من أي مكان في العالم عبر شبكة توصيل عالمية.</p></div></div></section>
+</main>
+<footer>♪ ألحان — صُنع بحب للموسيقى العربية © 2026</footer>
+<div id="player"><div>الآن يُعزف: <span id="now">اختر مقطعًا للاستماع</span></div><div class="bars"><i></i><i></i><i></i><i></i></div><button class="play" id="stop">⏹ إيقاف</button></div>
+<script>
+const data=[
+{name:'تقاسيم حجاز',cat:'مقام',icon:'🌙',desc:'ارتجال شرقي على مقام الحجاز بنغمات شجية.',notes:[293.66,311.13,370,392,440,392,370,311.13]},
+{name:'سماعي راست',cat:'مقام',icon:'☀️',desc:'لحن متوازن ومشرق على سيد المقامات.',notes:[261.63,293.66,329.63,349.23,392,349.23,329.63,293.66]},
+{name:'موال بياتي',cat:'مقام',icon:'🌹',desc:'موال دافئ يفيض بالحنين والعاطفة.',notes:[293.66,329.63,349.23,392,349.23,329.63,293.66,261.63]},
+{name:'ليالي صبا',cat:'مقام',icon:'✨',desc:'نغمات رقيقة مؤثرة من مقام الصبا.',notes:[293.66,311.13,349.23,370,349.23,311.13,293.66,277.18]},
+{name:'عود شرقي',cat:'آلة',icon:'🪕',desc:'رنين العود، ملك الآلات العربية.',notes:[220,261.63,293.66,329.63,392,329.63,293.66,261.63]},
+{name:'قانون ذهبي',cat:'آلة',icon:'🎹',desc:'أوتار القانون اللامعة في تقسيم قصير.',notes:[392,440,493.88,523.25,587.33,523.25,493.88,440]},
+{name:'ناي حزين',cat:'آلة',icon:'🎋',desc:'صوت الناي الصوفي العميق.',notes:[440,392,349.23,329.63,293.66,329.63,349.23,392]},
+{name:'إيقاع الوحدة',cat:'إيقاع',icon:'🥁',desc:'نبض إيقاعي عربي أصيل يحرّك الأقدام.',notes:[130.81,196,130.81,196,164.81,196,130.81,196]},
+{name:'إيقاع السماعي',cat:'إيقاع',icon:'🪘',desc:'إيقاع راقص من التراث الموسيقي العربي.',notes:[146.83,220,174.61,220,146.83,220,196,220]}];
+let cat='الكل',favs=JSON.parse(localStorage.getItem('alhan-favs')||'[]'),ctx,timer;
+const grid=document.getElementById('grid'),chips=document.getElementById('chips');
+['الكل','مقام','آلة','إيقاع'].forEach(c=>{let b=document.createElement('button');b.className='chip'+(c==cat?' on':'');b.textContent=c;b.onclick=()=>{cat=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x.textContent==c));render()};chips.appendChild(b)});
+function render(){let q=document.getElementById('q').value.trim(),list=data.filter(d=>(cat=='الكل'||d.cat==cat)&&(d.name.includes(q)||d.desc.includes(q)));
+if(document.getElementById('sort').value=='fav')list.sort((a,b)=>favs.includes(b.name)-favs.includes(a.name));
+grid.innerHTML=list.map(d=>'<article class="card"><div class="icon">'+d.icon+'</div><span class="tag">'+d.cat+'</span><h3>'+d.name+'</h3><p>'+d.desc+'</p><div class="row"><button class="play" onclick="play(\''+d.name+'\')">▶ استمع</button><button class="fav '+(favs.includes(d.name)?'on':'')+'" aria-label="مفضلة" onclick="fav(\''+d.name+'\')">'+(favs.includes(d.name)?'❤️':'🤍')+'</button></div></article>').join('');
+document.getElementById('empty').hidden=list.length>0}
+function fav(n){favs=favs.includes(n)?favs.filter(x=>x!=n):[...favs,n];localStorage.setItem('alhan-favs',JSON.stringify(favs));render()}
+function stop(){clearInterval(timer);document.getElementById('player').classList.remove('playing');document.getElementById('now').textContent='اختر مقطعًا للاستماع'}
+function play(n){let d=data.find(x=>x.name==n);ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();stop();document.getElementById('now').textContent=d.icon+' '+d.name;document.getElementById('player').classList.add('playing');let i=0;
+let tone=()=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type=d.cat=='إيقاع'?'sine':'triangle';o.frequency.value=d.notes[i%d.notes.length];g.gain.setValueAtTime(.25,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.55);o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+.6);i++};tone();timer=setInterval(tone,520)}
+document.getElementById('stop').onclick=stop;document.getElementById('q').oninput=render;document.getElementById('sort').onchange=render;render();
+</script>
+</body>
+</html>
